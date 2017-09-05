@@ -1,5 +1,3 @@
-# Integrated opensource solutions
-
 * WeiFen Luo’s DockPanelSuite  project  https://sourceforge.net/projects/dockpanelsuite/ The Weifenluo DockPanel Suite is an open source library (under the MIT license) that extends the .NET WinForms API to support forms that can be interactively docked by a user to customise their application UI layout. It supports the look and feel of Visual Studio .NET and is widely used by other open source projects.
 * ObjectListView  http://objectlistview.sourceforge.net  ObjectListView is a C# wrapper around a .NET ListView. It makes the ListView much easier to use and teaches it some neat new tricks.
 * Apache log4net library  https://logging.apache.org/log4net/  The Apache log4net library is a tool to help the programmer output log statements to a variety of output targets. log4net is a port of the excellent Apache log4j™ framework to the Microsoft® .NET runtime. We have kept the framework similar in spirit to the original log4j while taking advantage of new features in the .NET runtime.
