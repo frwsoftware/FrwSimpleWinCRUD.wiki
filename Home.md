@@ -121,7 +121,7 @@ Next, you need to create your own data model. Each entity of the data model is a
         //Complex field
         [JDisplayName("Favoirt student last name")]
         [JReadOnly, JsonIgnore]
-        public string JExampleDto2Description
+        public string FavoritStudentLastName
         {
             get
             {
