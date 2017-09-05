@@ -3,7 +3,7 @@
 In order to start working you need to create your own empty Windows Forms project and reference the necessary libraries  (it is possible to take the  demonstration template for the basics).
 Next, you need to create your own data model. Each entity of the data model is a c # class (POCOs - Plain old CLR objects). Field names, data types, and relationships are described using annotations.
 
-Simple dto
+## Simple dto
 
     [JDisplayName("Student")]
     [JEntity]
@@ -34,7 +34,7 @@ Simple dto
         public IList<TeacherDto> Teachers { get; set; }
     }
 
-Complex dto
+## Complex dto
 
     [JDisplayName("Teacher")]
     [JEntity]
@@ -135,7 +135,9 @@ After that, you already get a fully functional application, in which for each en
 The composition and layout of the windows, as well as the settings of the lists (composition and order of the columns, etc.) are saved in the user settings between application starts.
 Writing business logic.
 Note that to implement simple operations of adding, updating, deleting data, you do not need to write any business logic at all.
-            Examples of operations.
+            
+# Examples of operations.
+
             ///////////////////////////////////////////////////
             //Simple operations
             ///////////////////////////////////////////////////
@@ -223,8 +225,9 @@ Note that to implement simple operations of adding, updating, deleting data, you
             Dm.Instance.SaveObject(teacher2);
 
 # Extention
-
+## Extension of the list
 Extension of the list functionality (adding non-standard columns, non-standard column layout, context menu items). It is solved by creating a list class inherited from SimpleListWindow and adding the necessary functionality to it. The list class must be registered in its application manager class, inherited from the AppManager class.
 
-Extension of the data model. Create your annotations. A special handler for editing such fields is called in its application manager class, inherited from the AppManager class and in its data manager class inherited from the Dm class.
+## Extension of the data model.
+Create your annotations. A special handler for editing such fields is called in its application manager class, inherited from the AppManager class and in its data manager class inherited from the Dm class.
 Connect to existing databases. Use this data instead of or in parallel with the built-in storage system. It is implemented in the data manager class inherited from the Dm class.
