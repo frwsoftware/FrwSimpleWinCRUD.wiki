@@ -1,0 +1,9 @@
+# Integrated opensource solutions
+
+* WeiFen Luo’s DockPanelSuite  project  https://sourceforge.net/projects/dockpanelsuite/ The Weifenluo DockPanel Suite is an open source library (under the MIT license) that extends the .NET WinForms API to support forms that can be interactively docked by a user to customise their application UI layout. It supports the look and feel of Visual Studio .NET and is widely used by other open source projects.
+* ObjectListView  http://objectlistview.sourceforge.net  ObjectListView is a C# wrapper around a .NET ListView. It makes the ListView much easier to use and teaches it some neat new tricks.
+* Apache log4net library  https://logging.apache.org/log4net/  The Apache log4net library is a tool to help the programmer output log statements to a variety of output targets. log4net is a port of the excellent Apache log4j™ framework to the Microsoft® .NET runtime. We have kept the framework similar in spirit to the original log4j while taking advantage of new features in the .NET runtime.
+* HtmlFragmentHelper  https://github.com/ruffin--/HtmlFragmentHelper  HtmlFragmentHelper makes handling Microsoft HTML clipboard format easy in your .NET applications. Written in C#, it parses HTML clipboard metadata in the clipboard and separates it from the HTML source, and further parses the precise source that belongs to the selected html fragment in the clipboard. Each property is then easily accessible from a strongly typed view model, rather than losing them in a blob of text.
+* Json.NET http://www.newtonsoft.com/json Popular high-performance JSON framework for .NET
+* PropertyBag.cs  (c) Tony Allowatt https://www.codeproject.com/Articles/3397/Bending-the-NET-PropertyGrid-to-Your-Will
+* Chinook Database https://chinookdatabase.codeplex.com/  Chinook is a sample database available for SQL Server, Oracle, MySQL, etc. It can be created by running a single SQL script.
