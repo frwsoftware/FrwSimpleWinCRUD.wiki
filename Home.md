@@ -2,6 +2,8 @@ Basic Usage Scenario
 In order to start working you need to create your own empty Windows Forms project and reference the necessary libraries  (it is possible to take the  demonstration template for the basics).
 Next, you need to create your own data model. Each entity of the data model is a c # class (POCOs - Plain old CLR objects). Field names, data types, and relationships are described using annotations.
 
+Simple dto
+
     [JDisplayName("Student")]
     [JEntity]
     public class StudentDto
@@ -31,7 +33,9 @@ Next, you need to create your own data model. Each entity of the data model is a
         public IList<TeacherDto> Teachers { get; set; }
     }
 
-   [JDisplayName("Teacher")]
+Complex dto
+
+    [JDisplayName("Teacher")]
     [JEntity]
     public class TeacherDto
     {
